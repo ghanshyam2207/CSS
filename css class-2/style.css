@@ -1,0 +1,28 @@
+.main{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.container{
+    width: 400px;
+    height: 200px;
+    border: 2px solid black;
+  
+}
+
+.second{
+    width: 400px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 50%;
+  
+}
+
+.third{
+    width: 400px;
+    height: 300px;
+    border: 2px solid black;
+ 
+  
+}
